@@ -33,7 +33,9 @@ Take the $8$-vertex bipartite graph on `Fin 8` with parts $L = \{0, 1, 2\}$ and 
 - E. DeLaViña, *Written on the Wall II: Conjectures of Graffiti.pc*, Conjecture 204: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html
 - `google-deepmind/formal-conjectures`: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/WrittenOnTheWallII/GraphConjecture204.lean
 
-## Author & License
+## Contributions and license
 
-- Author: 洪浩淼 (Hong Haomiao)
+- Project lead: 洪浩淼 (Hong Haomiao)
 - License: Apache-2.0
+
+Hong Haomiao directed the project and maintains the repository. Gemini Neon generated and debugged the Lean proofs. Codex reviewed the metadata, recompiled the Lean files and checked the target signatures and axioms. The intentional placeholders in `Challenge.lean` specify the comparison targets.
